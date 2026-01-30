@@ -15,6 +15,8 @@ import groundwaterPredict from "./api/groundwater_predict.js";
 import groundwaterMap from "./api/groundwater_map.js"; 
 // Register routes
 app.use("/api", groundwaterPredict);
+app.use("/api", groundwaterRechargePredict);
+app.use("/api", groundwaterMap);
 
 // Start server
 const PORT = process.env.PORT || 3000;
@@ -23,5 +25,4 @@ app.listen(PORT, () => {
   console.log(`Backend running on port ${PORT}`);
 });
 
-app.use("/api", groundwaterRechargePredict);
-app.use("/api", groundwaterMap); 
+ 
